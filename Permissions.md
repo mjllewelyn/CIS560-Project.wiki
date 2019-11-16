@@ -1,19 +1,27 @@
 Runner
-- Make training runs
-- Delete training runs
-- Make a race participant
-- Delete a race participant
-- Can archive itself
+- Training Runs
+    - Make training runs
+    - Delete training runs
+- Race Participants
+    - Make a race participant
+    - Delete a race participant
+
+    - Can archive itself
 
 Coach
-- Make race
-- Update race
-- Update race participant if race creator
-- Archive race
-- Make race participant
-- Delete race participant
-- Create a team
-- archive teams
-- create runners
-- archive runners
-- can archive itself
+- Races
+    - Make race
+    - Update race
+    - Update race participant if race creator
+    - Archive race
+- Race Participants
+    - Make race participant
+    - Delete race participant
+- Teams
+    - Create a team
+    - archive teams
+- Runners
+    - create runners
+    - archive runners
+
+    - Can archive itself
