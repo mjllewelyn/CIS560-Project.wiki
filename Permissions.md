@@ -4,6 +4,7 @@ Runner
 - Make a race participant
 - Delete a race participant
 - Can archive itself
+
 Coach
 - Make race
 - Update race
