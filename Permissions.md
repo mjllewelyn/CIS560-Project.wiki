@@ -20,8 +20,4 @@ Coach
 - Teams
     - Create a team
     - archive teams
-- Runners
-    - create runners
-    - archive runners
-
-    - Can archive itself
+- Can archive itself
