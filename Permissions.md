@@ -2,11 +2,7 @@ Runner
 - Training Runs
     - Make training runs
     - Delete training runs
-- Race Participants
-    - Make a race participant
-    - Delete a race participant
-
-    - Can archive itself
+- Can archive itself
 
 Coach
 - Races
